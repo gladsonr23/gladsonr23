@@ -1,64 +1,58 @@
-<h1 align="center">Hey, I'm Gladson 👋</h1>
-
-<p align="center">
-  <em>Full-stack developer exploring web technologies and building cool things.</em>
-</p>
-
-<br />
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,tailwind,nestjs,py,github,js,mysql,supabase" height="60" alt="Tech stack" />
-</p>
-
-<h2 align="center">🌐 Find me around the web</h2>
-
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" alt="LinkedIn" />
-  </a>
-  <a href="YOUR_TWITTER_URL">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=x&label=&color=000000&logoColor=white&style=for-the-badge" height="25" alt="X" />
-  </a>
-  <a href="YOUR_DISCORD_URL">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=5865F2&logoColor=white&style=for-the-badge" height="25" alt="Discord" />
-  </a>
-  <a href="YOUR_TWITCH_URL">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&style=for-the-badge" height="25" alt="Twitch" />
-  </a>
-  <a href="YOUR_DEVTO_URL">
-    <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&style=for-the-badge" height="25" alt="dev.to" />
-  </a>
-</p>
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gladsonr23&locale=en&mode=daily&theme=dracula&hide_border=true&border_radius=5" height="150" alt="GitHub streak stats" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/gladsonr23/gladsonr23/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false" height="150" alt="GitHub trophies" />
-</p>
-
-<h2 align="center">👾 Contribution Game</h2>
+<div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/gladsonr23/gladsonr23/pacman-output/puzzle-bobble-contribution-graph-dark.svg?game=puzzle-bobble"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/gladsonr23/gladsonr23/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble"
-  />
-  <img
-    alt="Pac-Man contribution graph"
-    src="https://raw.githubusercontent.com/gladsonr23/gladsonr23/pacman-output/puzzle-bobble-contribution-graph.svg?game=puzzle-bobble"
-  />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=E6EDF3&height=170&section=header&text=Gladson&fontColor=0D1117&fontSize=40" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:5B8DEF&height=170&section=header&text=Gladson&fontColor=E6EDF3&fontSize=40" alt="Waving banner reading Gladson" />
 </picture>
 
-<p align="center">
-  <em>Thanks for stopping by! ✨</em>
-</p>
+<h1>✧ A little corner of the internet ✧</h1>
+
+<!-- TODO: Replace the three placeholder tagline lines. -->
+<img src="https://readme-typing-svg.demolab.com?color=5B8DEF&center=true&vCenter=true&width=520&lines=TODO%3A+tagline+one;TODO%3A+tagline+two;TODO%3A+tagline+three" alt="Cycling tagline, with three lines to be filled in" />
+
+I build web apps, explore new technologies, and turn ideas into projects. ✨
+
+<h2>✧ Tools of the trade ✧</h2>
+
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,nodejs,react" alt="Kotlin, Android Studio, Node.js, and React icons" />
+
+<h2>✧ Small steps, steady streaks ✧</h2>
+
+<table>
+<tr>
+<td><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=gladsonr23&theme=dark&background=E6EDF3&ring=5B8DEF&fire=5B8DEF&currStreakLabel=0D1117&sideLabels=0D1117&dates=0D1117&currStreakNum=0D1117&sideNums=0D1117&stroke=E6EDF3" />
+  <img src="https://streak-stats.demolab.com?user=gladsonr23&theme=dark&background=0D1117&ring=5B8DEF&fire=5B8DEF&currStreakLabel=E6EDF3&sideLabels=9CA3AF&dates=9CA3AF&currStreakNum=E6EDF3&sideNums=E6EDF3&stroke=0D1117" alt="GitHub contribution streak card for gladsonr23" />
+</picture></td>
+<td><img src="assets/graduation-bear.png" alt="A bear graduate mascot wearing glasses, a graduation cap, and a blue scarf" width="180" /></td>
+</tr>
+</table>
+
+<h2>✧ A little impact ✧</h2>
+
+<!-- TODO: Add three verified impact points. -->
+
+<h2>✧ A note to keep ✧</h2>
+
+*“Stay curious. Make something kind.”*
+
+<h2>✧ The journey ✧</h2>
+
+<!-- TODO: Add the two verified year and event entries. -->
+```mermaid
+timeline
+    TODO year : TODO event
+    TODO year : TODO event
+```
+
+<h2>✧ Featured projects ✧</h2>
+
+- [Nexora](https://github.com/gladsonr23/nexora) — <!-- TODO: add a verified one-line description. -->
+- [Briefly](https://github.com/gladsonr23/briefly-url-shortener) — <!-- TODO: add a verified one-line description. -->
+- ChopLab — <!-- TODO: add the real repository URL and a verified one-line description. -->
+
+<h2>✧ Find me ✧</h2>
+
+<!-- TODO: Add the LinkedIn URL and email address. Website is optional. -->
+
+</div>

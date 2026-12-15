@@ -1,0 +1,1 @@
+The current mascot is an original bear graduate with glasses, cap, varsity-inspired outfit, scarf, and sneakers. Its dreamy magenta-purple cloud sky, starbursts, and midnight-blue ground are inspired by the user's reference. The outer canvas remains transparent. Earlier mascot versions are preserved alongside this file.
