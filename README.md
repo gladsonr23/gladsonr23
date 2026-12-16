@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=E6EDF3&height=170&section=header&text=Gladson&fontColor=0D1117&fontSize=40" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=E6EDF3&height=170&section=header&text=Gladson R&fontColor=0D1117&fontSize=40" />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:5B8DEF&height=170&section=header&text=Gladson&fontColor=E6EDF3&fontSize=40" alt="Waving banner reading Gladson" />
 </picture>
 
